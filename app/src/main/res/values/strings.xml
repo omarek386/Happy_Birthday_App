@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Happy Birthday</string>
+    <string name="happy_birthday_sam">Happy Birthday Sam!</string>
+    <string name="segnatur_text">From Emma</string>
+</resources>

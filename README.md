@@ -89,6 +89,8 @@ Happy_Birthday_App/
 │       │   └── ExampleUnitTest.kt                         # Local JUnit 4 unit test template
 │       └── androidTest/java/com/example/happybirthday/
 │           └── ExampleInstrumentedTest.kt                 # AndroidX instrumented package context test
+├── docs/
+│   └── code-review.md                                     # File-by-file static code review & lint notes
 ├── gradle/
 │   ├── libs.versions.toml                                 # Centralized Gradle Version Catalog
 │   └── wrapper/

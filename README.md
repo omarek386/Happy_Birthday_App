@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=220&section=header&text=Happy%20Birthday%20App&fontSize=46&fontColor=F0F6FC&fontAlignY=38&desc=Native%20Android%20Birthday%20Card%20%E2%80%A2%20Kotlin%20%26%20Jetpack%20Compose&descSize=16&descAlignY=60&descColor=D8EAEC&animation=fadeIn" width="100%" alt="Happy Birthday App Banner" />
+<img src="assets/banner.svg" width="100%" alt="Happy Birthday App Banner" />
 
 <p>
   <img src="https://img.shields.io/badge/Kotlin-2.0.21-396685?style=for-the-badge&logo=kotlin&logoColor=79ADAD&labelColor=21384A" alt="Kotlin 2.0.21" />
@@ -187,6 +187,6 @@ chmod +x gradlew
   </a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=120&section=footer" width="100%" alt="Footer Wave" />
+<img src="assets/footer.svg" width="100%" alt="Footer Wave" />
 
 </div>
